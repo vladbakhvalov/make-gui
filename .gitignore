@@ -1,0 +1,27 @@
+# Binaries
+make-gui
+*.exe
+
+# Build output
+/dist/
+
+# Test artifacts
+coverage.out
+coverage.html
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Local favorites (user-specific)
+.make-menu.json
+
+# Vendor directory (optional — uncomment if you prefer `go mod download`)
+# vendor/
